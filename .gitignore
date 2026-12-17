@@ -1,0 +1,14 @@
+.env
+backend/vendor/
+backend/.env
+backend/database/*.sqlite*
+backend/storage/app/public/*
+backend/storage/logs/*
+backend/public/storage
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/test-results/
+frontend/playwright-report/
+.DS_Store
+.playwright-cli/

@@ -1,0 +1,10 @@
+vendor
+.env
+database/*.sqlite*
+storage
+public/storage
+node_modules
+.git
+.claude
+.agents
+.opencode
